@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Информационная безопасность | Учебный проект</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Cyber<span class="logo-highlight">Safe</span></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="#threats" class="nav-link"><i class="fas fa-bug"></i> Угрозы</a></li>
+                    <li><a href="#protection" class="nav-link"><i class="fas fa-user-shield"></i> Защита</a></li>
+                    <li><a href="#test" class="nav-link"><i class="fas fa-brain"></i> Тест</a></li>
+                    <li><a href="#resources" class="nav-link"><i class="fas fa-link"></i> Ресурсы</a></li>
+                </ul>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Информационная <span class="highlight">безопасность</span></h1>
+                    <p class="subtitle">Учебный проект по защите данных в цифровом мире</p>
+                    <p class="description">Узнайте о киберугрозах и научитесь защищать свои данные с помощью простых правил цифровой гигиены</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-text">утечек из-за ошибок людей</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">8 сек</div>
+                            <div class="stat-text">взлом простого пароля</div>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#protection" class="btn btn-primary">
+                            <i class="fas fa-shield-alt"></i> Как защититься
+                        </a>
+                        <a href="#test" class="btn btn-secondary">
+                            <i class="fas fa-question-circle"></i> Пройти тест
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="adrms.jpg" alt="Кибербезопасность">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Угрозы -->
+    <section id="threats" class="section threats">
+        <div class="container">
+            <h2 class="section-title">Основные угрозы</h2>
+            <p class="section-subtitle">Опасности, которые подстерегают вас в интернете</p>
+            
+            <div class="threats-grid">
+                <!-- Вирусы -->
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-virus"></i>
+                    </div>
+                    <h3>Вредоносное ПО</h3>
+                    <p><strong>Вирусы, трояны, шпионские программы</strong></p>
+                    <p>Программы, которые повреждают систему, крадут данные или шпионят за вами</p>
+                    <div class="threat-example">
+                        <strong>Пример:</strong> Программа-шифровальщик блокирует файлы и требует выкуп
+                    </div>
+                </div>
+                
+                <!-- Фишинг -->
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3>Фишинг</h3>
+                    <p><strong>Поддельные письма и сайты</strong></p>
+                    <p>Мошенники притворяются банками или сервисами, чтобы выманить ваши данные</p>
+                    <div class="threat-example">
+                        <strong>Как распознать:</strong> Ошибки в email, срочные требования, странные ссылки
+                    </div>
+                </div>
+                
+                <!-- Кибербуллинг -->
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-comment-slash"></i>
+                    </div>
+                    <h3>Кибербуллинг</h3>
+                    <p><strong>Травля в интернете</strong></p>
+                    <p>Оскорбления, угрозы и распространение ложной информации в сети</p>
+                    <div class="threat-example">
+                        <strong>Что делать:</strong> Не отвечать, сохранить скриншоты, заблокировать, рассказать взрослым
+                    </div>
+                </div>
+                
+                <!-- Другие угрозы -->
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Другие угрозы</h3>
+                    <ul class="threat-list">
+                        <li><i class="fas fa-exclamation-triangle"></i> Небезопасный Wi-Fi</li>
+                        <li><i class="fas fa-id-card"></i> Кража личности</li>
+                        <li><i class="fas fa-shopping-cart"></i> Интернет-мошенничество</li>
+                        <li><i class="fas fa-database"></i> Утечки данных</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Защита -->
+    <section id="protection" class="section protection">
+        <div class="container">
+            <h2 class="section-title">Как защититься</h2>
+            <p class="section-subtitle">Практические советы по цифровой безопасности</p>
+            
+            <div class="protection-content">
+                <!-- Пароли -->
+                <div class="protection-card">
+                    <div class="protection-header">
+                        <div class="protection-number">01</div>
+                        <div class="protection-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Надёжные пароли</h3>
+                    </div>
+                    <div class="protection-body">
+                        <p><strong>Что делать:</strong></p>
+                        <ul>
+                            <li>Используйте минимум 12 символов</li>
+                            <li>Буквы (верхний/нижний регистр), цифры, спецсимволы</li>
+                            <li>Разные пароли для разных сервисов</li>
+                            <li>Используйте менеджер паролей</li>
+                        </ul>
+                        
+                        <div class="password-generator">
+                            <h4>Генератор паролей:</h4>
+                            <div class="password-display" id="passwordDisplay">Нажмите "Сгенерировать"</div>
+                            <div class="password-options">
+                                <label><input type="checkbox" id="uppercase" checked> A-Z</label>
+                                <label><input type="checkbox" id="lowercase" checked> a-z</label>
+                                <label><input type="checkbox" id="numbers" checked> 0-9</label>
+                                <label><input type="checkbox" id="symbols"> !@#$%</label>
+                            </div>
+                            <div class="password-length">
+                                <label>Длина: <span id="lengthValue">12</span></label>
+                                <input type="range" id="lengthSlider" min="8" max="20" value="12">
+                            </div>
+                            <button class="btn btn-primary" id="generatePassword">
+                                <i class="fas fa-sync-alt"></i> Сгенерировать
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Двухфакторная аутентификация -->
+                <div class="protection-card">
+                    <div class="protection-header">
+                        <div class="protection-number">02</div>
+                        <div class="protection-icon">
+                            <i class="fas fa-check-double"></i>
+                        </div>
+                        <h3>2FA (Двухфакторная аутентификация)</h3>
+                    </div>
+                    <div class="protection-body">
+                        <p><strong>Как это работает:</strong></p>
+                        <ol>
+                            <li>Вводите пароль</li>
+                            <li>Получаете код на телефон/в приложении</li>
+                            <li>Вводите код для входа</li>
+                        </ol>
+                        
+                        <div class="services-2fa">
+                            <h4>Где включить 2FA:</h4>
+                            <div class="service-list">
+                                <div class="service">
+                                    <i class="fab fa-google"></i>
+                                    <span>Google</span>
+                                </div>
+                                <div class="service">
+                                    <i class="fab fa-vk"></i>
+                                    <span>ВКонтакте</span>
+                                </div>
+                                <div class="service">
+                                    <i class="fas fa-university"></i>
+                                    <span>Банки</span>
+                                </div>
+                                <div class="service">
+                                    <i class="fab fa-telegram"></i>
+                                    <span>Telegram</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Фишинг защита -->
+                <div class="protection-card">
+                    <div class="protection-header">
+                        <div class="protection-number">03</div>
+                        <div class="protection-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3>Защита от фишинга</h3>
+                    </div>
+                    <div class="protection-body">
+                        <div class="phishing-quiz">
+                            <h4>Тест: Какое письмо фишинговое?</h4>
+                            
+                            <div class="email-example" id="email1">
+                                <div class="email-header">
+                                    <strong>От:</strong> support@bank.ru
+                                    <br>
+                                    <strong>Тема:</strong> Подтвердите вход в аккаунт
+                                </div>
+                                <p>Вы вошли с нового устройства. Если это были не вы, нажмите кнопку ниже.</p>
+                                <button class="btn btn-small" onclick="checkEmail(1)">Проверить активность</button>
+                            </div>
+                            
+                            <div class="email-example phishing" id="email2">
+                                <div class="email-header">
+                                    <strong>От:</strong> security@b4nk.ru
+                                    <br>
+                                    <strong>Тема:</strong> СРОЧНО! Ваш счёт заблокирован!
+                                </div>
+                                <p>Перейдите по ссылке и введите данные карты для разблокировки: <a href="#">http://bank-secure321.ru</a></p>
+                            </div>
+                            
+                            <div class="quiz-result" id="quizResult">
+                                <!-- Результат появится здесь -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Соцсети -->
+                <div class="protection-card">
+                    <div class="protection-header">
+                        <div class="protection-number">04</div>
+                        <div class="protection-icon">
+                            <i class="fas fa-user-lock"></i>
+                        </div>
+                        <h3>Безопасность в соцсетях</h3>
+                    </div>
+                    <div class="protection-body">
+                        <div class="privacy-checklist">
+                            <h4>Чек-лист настроек приватности:</h4>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="privacy1">
+                                <label for="privacy1">Профиль скрыт от поисковиков</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="privacy2">
+                                <label for="privacy2">Фото видны только друзьям</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="privacy3">
+                                <label for="privacy3">Скрыт номер телефона</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="privacy4">
+                                <label for="privacy4">Отключена геолокация на фото</label>
+                            </div>
+                            <div class="checklist-item">
+                                <input type="checkbox" id="privacy5">
+                                <label for="privacy5">Двухэтапная аутентификация включена</label>
+                            </div>
+                            
+                            <div class="privacy-tip">
+                                <i class="fas fa-lightbulb"></i>
+                                <strong>Совет:</strong> Не публикуйте домашний адрес, номер школы и другую личную информацию
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тест -->
+    <section id="test" class="section test">
+        <div class="container">
+            <h2 class="section-title">Проверьте свои знания</h2>
+            <p class="section-subtitle">Пройдите тест по информационной безопасности</p>
+            
+            <div class="test-container">
+                <div class="test-card">
+                    <div class="test-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-text">Вопрос <span id="currentQuestion">1</span>/5</div>
+                    </div>
+                    
+                    <div class="question-container">
+                        <div class="question" id="question1">
+                            <h3>Какой пароль самый надежный?</h3>
+                            <div class="options">
+                                <label class="option">
+                                    <input type="radio" name="q1" value="a">
+                                    <span>123456</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q1" value="b">
+                                    <span>qwerty</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q1" value="c">
+                                    <span>J8#kL92!mN34</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q1" value="d">
+                                    <span>пароль</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="question" id="question2" style="display: none;">
+                            <h3>Что такое фишинг?</h3>
+                            <div class="options">
+                                <label class="option">
+                                    <input type="radio" name="q2" value="a">
+                                    <span>Вид рыбалки</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q2" value="b">
+                                    <span>Программа-вирус</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q2" value="c">
+                                    <span>Мошенничество через поддельные письма</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q2" value="d">
+                                    <span>Взлом соцсетей</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="question" id="question3" style="display: none;">
+                            <h3>Что делать при получении подозрительного письма от "банка"?</h3>
+                            <div class="options">
+                                <label class="option">
+                                    <input type="radio" name="q3" value="a">
+                                    <span>Перейти по ссылке и проверить</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q3" value="b">
+                                    <span>Удалить письмо</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q3" value="c">
+                                    <span>Написать в банк через официальный сайт</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q3" value="d">
+                                    <span>Переслать другу</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="question" id="question4" style="display: none;">
+                            <h3>Как часто нужно менять пароли?</h3>
+                            <div class="options">
+                                <label class="option">
+                                    <input type="radio" name="q4" value="a">
+                                    <span>Никогда, если сложный</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q4" value="b">
+                                    <span>Раз в 1-3 месяца</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q4" value="c">
+                                    <span>Раз в год</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q4" value="d">
+                                    <span>Только если взломали</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="question" id="question5" style="display: none;">
+                            <h3>Что такое двухфакторная аутентификация?</h3>
+                            <div class="options">
+                                <label class="option">
+                                    <input type="radio" name="q5" value="a">
+                                    <span>Два пароля вместо одного</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q5" value="b">
+                                    <span>Вход по отпечатку пальца + пароль</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q5" value="c">
+                                    <span>Пароль + код из SMS/приложения</span>
+                                </label>
+                                <label class="option">
+                                    <input type="radio" name="q5" value="d">
+                                    <span>Вход с двух устройств</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="test-controls">
+                        <button class="btn btn-secondary" id="prevBtn" disabled>
+                            <i class="fas fa-arrow-left"></i> Назад
+                        </button>
+                        <button class="btn btn-primary" id="nextBtn">
+                            Далее <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-success" id="submitBtn" style="display: none;">
+                            <i class="fas fa-check"></i> Завершить тест
+                        </button>
+                    </div>
+                    
+                    <div class="test-result" id="testResult" style="display: none;">
+                        <!-- Результаты появятся здесь -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ресурсы -->
+    <section id="resources" class="section resources">
+        <div class="container">
+            <h2 class="section-title">Полезные ресурсы</h2>
+            <p class="section-subtitle">Программы и сервисы для вашей безопасности</p>
+            
+            <div class="resources-grid">
+                <!-- Антивирусы -->
+                <div class="resource-category">
+                    <h3><i class="fas fa-shield-virus"></i> Антивирусы</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fab fa-windows"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Microsoft Defender</h4>
+                                <p>Бесплатный встроенный антивирус Windows</p>
+                            </div>
+                            <a href="https://www.microsoft.com" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Avast Free Antivirus</h4>
+                                <p>Бесплатный антивирус с базовой защитой</p>
+                            </div>
+                            <a href="https://www.avast.com" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Менеджеры паролей -->
+                <div class="resource-category">
+                    <h3><i class="fas fa-key"></i> Менеджеры паролей</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Bitwarden</h4>
+                                <p>Бесплатный, с открытым исходным кодом</p>
+                            </div>
+                            <a href="https://bitwarden.com" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>KeePass</h4>
+                                <p>Локальное хранение паролей</p>
+                            </div>
+                            <a href="https://keepass.info" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>          
+                </div>
+                
+                <!-- Проверка утечек -->
+                <div class="resource-category">
+                    <h3><i class="fas fa-search"></i> Проверка утечек</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-user-secret"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Have I Been Pwned</h4>
+                                <p>Проверьте, были ли ваши данные в утечках</p>
+                            </div>
+                            <a href="https://haveibeenpwned.com" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-virus"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>VirusTotal</h4>
+                                <p>Проверка файлов и ссылок на вирусы</p>
+                            </div>
+                            <a href="https://www.virustotal.com" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Обучение -->
+                <div class="resource-category">
+                    <h3><i class="fas fa-graduation-cap"></i> Обучение</h3>
+                    <div class="resource-list">
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>КиберЛига</h4>
+                                <p>Бесплатные уроки по кибербезопасности</p>
+                            </div>
+                            <a href="https://cyberliga.org" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="resource-item">
+                            <div class="resource-icon">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Урок цифры</h4>
+                                <p>Уроки по кибербезопасности для школьников</p>
+                            </div>
+                            <a href="https://урокцифры.рф" class="resource-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Cyber<span class="logo-highlight">Safe</span></span>
+                    </div>
+                    <p>Учебный проект по информационной безопасности</p>
+                    <p>Тема: Основы защиты данных в интернете</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#threats">Угрозы</a></li>
+                        <li><a href="#protection">Защита</a></li>
+                        <li><a href="#test">Тест</a></li>
+                        <li><a href="#resources">Ресурсы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>+7(212)-121-21-21</h3>
+                    <h3>г.Цивильск ул.Садовая 18</h3>
+                    <p>Используйте знания на практике!</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Учебный проект "CyberSafe". Все материалы для образовательных целей.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
